@@ -1,0 +1,67 @@
+[
+  {
+    "id": "linus-torvalds",
+    "name": "Linus Torvalds",
+    "photo": "linus-torvalds.jpg",
+    "knownFor": "Created Linux, the kernel running most of the world's servers, Android devices, and supercomputers. Also created Git, now used by virtually every software team on earth.",
+    "uniqueEdge": "Combines brutal technical standards with the patience to steward a global open-source project for 30+ years. No one else has shipped infrastructure this fundamental at this scale.",
+    "nationality": "Finnish",
+    "nationalityFlag": "🇫🇮",
+    "currentResidency": "Portland, Oregon, USA",
+    "residencyFlag": "🇺🇸",
+    "birthYear": 1969,
+    "tags": ["finnish", "global"]
+  },
+  {
+    "id": "jensen-huang",
+    "name": "Jensen Huang",
+    "photo": "jensen-huang.jpg",
+    "knownFor": "Co-founded NVIDIA and turned a graphics chip company into the backbone of modern AI. The H100 GPU is the most sought-after piece of silicon in history.",
+    "uniqueEdge": "Held the long game on parallel compute when the world thought GPUs were just for games. His 30-year bet on programmable silicon now powers every major AI lab.",
+    "nationality": "Taiwanese-American",
+    "nationalityFlag": "🇹🇼",
+    "currentResidency": "Silicon Valley, California, USA",
+    "residencyFlag": "🇺🇸",
+    "birthYear": 1963,
+    "tags": ["global"]
+  },
+  {
+    "id": "tim-berners-lee",
+    "name": "Tim Berners-Lee",
+    "photo": "tim-berners-lee.jpg",
+    "knownFor": "Invented the World Wide Web in 1989. Gave it away for free, changing everything about how humans share information.",
+    "uniqueEdge": "Chose not to patent the web. Most influential acts of technical generosity in history — and he keeps advocating for an open, decentralised web decades later.",
+    "nationality": "British",
+    "nationalityFlag": "🇬🇧",
+    "currentResidency": "London, UK / Boston, USA",
+    "residencyFlag": "🇬🇧",
+    "birthYear": 1955,
+    "tags": ["global"]
+  },
+  {
+    "id": "peter-vesterbacka",
+    "name": "Peter Vesterbacka",
+    "photo": "peter-vesterbacka.jpg",
+    "knownFor": "Co-created Angry Birds at Rovio — the first mobile game to hit 1 billion downloads. Known as 'Mighty Eagle', pioneered mobile gaming as a mass-market category.",
+    "uniqueEdge": "Turned a small Finnish game studio into a global pop-culture phenomenon, proving that world-conquering consumer tech could come from Helsinki.",
+    "nationality": "Finnish",
+    "nationalityFlag": "🇫🇮",
+    "currentResidency": "Helsinki, Finland",
+    "residencyFlag": "🇫🇮",
+    "birthYear": 1969,
+    "tags": ["finnish", "global"]
+  },
+  {
+    "id": "slush",
+    "name": "Slush / Maria Sipilä",
+    "photo": "slush.jpg",
+    "knownFor": "Slush (founded in Helsinki) grew from a 300-person meetup to the world's leading startup event, shaping Europe's tech ecosystem.",
+    "uniqueEdge": "Built the playbook for how a small country creates a globally respected startup culture. Slush is why Helsinki is on the map for VCs and founders.",
+    "nationality": "Finnish",
+    "nationalityFlag": "🇫🇮",
+    "currentResidency": "Helsinki, Finland",
+    "residencyFlag": "🇫🇮",
+    "birthYear": 1985,
+    "tags": ["finnish"]
+  }
+]

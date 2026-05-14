@@ -134,12 +134,14 @@ export function createCard(
     incoming.offsetHeight // reflow
 
     incoming.style.transition = ''
+    incoming.style.transform = ''
+    incoming.style.opacity = ''
     incoming.classList.add('active')
 
     setTimeout(() => {
       outgoing.classList.remove('exiting')
-      outgoing.style.transform = 'translateX(100%)'
-      outgoing.style.opacity = '0'
+      outgoing.style.transform = ''
+      outgoing.style.opacity = ''
       currentFace = nextIndex
       setNeon(currentFace)
       isAnimating = false

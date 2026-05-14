@@ -86,7 +86,10 @@ export function renderHome(
 
     container.querySelector('#btn-select-all')?.addEventListener('click', () => {
       const filtered = getFilteredPeople()
-      setSubset(filtered.map(p => p.id))
+      const existing = getSubset()
+      const visibleIds = filtered.map(p => p.id)
+      const preserved = existing.filter(id => !visibleIds.includes(id))
+      setSubset([...preserved, ...visibleIds])
       render()
     })
 

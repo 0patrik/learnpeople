@@ -34,19 +34,28 @@ async function init() {
   }
 
   function showHome() {
+    cleanupDeck()
     renderNav('home')
     app.innerHTML = ''
     renderHome(app, people, (deck) => startDeck(deck))
   }
 
   function showGallery() {
+    cleanupDeck()
     renderNav('gallery')
     app.innerHTML = ''
     renderGallery(app, people, (person) => startDeck([person]))
   }
 
+  let deckProgressEl: HTMLElement | null = null
+  let deckBackBtn: HTMLElement | null = null
+
+  function cleanupDeck() {
+    deckProgressEl?.remove(); deckProgressEl = null
+    deckBackBtn?.remove();    deckBackBtn = null
+  }
+
   function startDeck(deck: Person[]) {
-    // Remove nav during deck study for focus
     document.querySelector('.nav')?.remove()
     app.innerHTML = ''
 
@@ -55,25 +64,24 @@ async function init() {
     const progressEl = document.createElement('div')
     progressEl.className = 'deck-progress'
     document.body.appendChild(progressEl)
+    deckProgressEl = progressEl
 
     const backBtn = document.createElement('button')
     backBtn.className = 'btn'
     backBtn.style.cssText = 'position:fixed;top:16px;left:24px;padding:6px 16px;font-size:10px;letter-spacing:2px'
     backBtn.textContent = '← BACK'
     backBtn.addEventListener('click', () => {
-      progressEl.remove()
-      backBtn.remove()
+      cleanupDeck()
       window.location.hash = '#/'
     })
     document.body.appendChild(backBtn)
+    deckBackBtn = backBtn
 
     function showCard() {
       app.innerHTML = ''
-      progressEl.textContent = `${index + 1} / ${deck.length}`
 
       if (index >= deck.length) {
-        progressEl.remove()
-        backBtn.remove()
+        cleanupDeck()
         app.innerHTML = `
           <div class="done-screen">
             <h2>Deck Complete</h2>
@@ -90,6 +98,8 @@ async function init() {
         })
         return
       }
+
+      progressEl.textContent = `${index + 1} / ${deck.length}`
 
       const person = deck[index]
       const card = createCard(person, (_id, _learned) => {
